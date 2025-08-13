@@ -1,0 +1,23 @@
+<!-- 작업 기본틀 샘플 필요시 가져다 쓰기 -->
+
+
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thyeleaf.org">
+<head>
+
+<th:block th:insert="~{fragments/common :: head('/필요 시 타이틀 작성')}"></th:block>
+
+</head>
+<body>
+	 
+	<nav th:replace="~{fragments/common :: header}"></nav>
+	
+	<!-- 여기는 작업할 영역 -->
+	
+	<div th:replace="~{fragments/common :: footer}"></div>
+
+
+	<th:block th:insert="~{fragments/common :: scripts}"></th:block>
+</body>
+</html>
